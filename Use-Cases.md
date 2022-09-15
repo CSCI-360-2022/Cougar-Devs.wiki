@@ -8,9 +8,9 @@ USE CASE #1
 **Stakeholders and Interests:**
 
 **User: **Wants to be able to purchase the ticket with minimal effort. Wants proof of purchase to confirm ticket purchase.
-**Government Tax Agencies:  **Wants to collect tax from every sale. May be multiple agencies, such as national, state, and county.
+**Government Tax Agencies:** Wants to collect tax from every sale. May be multiple agencies, such as national, state, and county.
 **Company:** Wants to be able to update the events available such as adding or deleting an event.
-**Payment Authorization Service: **Wants to receive digital authorization requests in the correct format and protocol. Wants to accurately account for their payables to the store.
+**Payment Authorization Service:** Wants to receive digital authorization requests in the correct format and protocol. Wants to accurately account for their payables to the store.
 
 **Preconditions:** User is logged in and must have a form of payment, User already selected an event from events.
 **Postconditions:** Users are able to purchase a ticket. Taxes are correctly calculated. Receipt is generated.
