@@ -1,8 +1,8 @@
 CharlestonEvents Glossary:
 
 
-Terms:				Definitions:
+Terms:\t			Definitions:\n
 
-items 				Product of service for sale
-tickets 			Electronic form of entry to specified show
+items\t 				Product of service for sale
+tickets\t 			Electronic form of entry to specified show
 ...
