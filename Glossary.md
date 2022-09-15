@@ -1,1 +1,8 @@
-This is where our Glossary is going to go!
+CharlestonEvents Glossary:
+
+
+Terms:				Definitions:
+
+items 				Product of service for sale
+tickets 			Electronic form of entry to specified show
+...
