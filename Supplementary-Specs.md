@@ -1,5 +1,4 @@
-Charleston Events Supplementary Specs:
-
+CharlestonEvents Supplementary Specs:
 
 Revision History:
 
@@ -10,11 +9,13 @@ Introduction
 This document is the repository of CharlestonEvents requirements which are not shown in use cases
 
 Functionality
-(Seen commonly across several use cases) ** CANT DO UNTIL USE CASES COMPLETE
-	Logging and Error handling
-	Pluggable Rules
+	General Use
+Program should allow users to log in as well as browse shows, enter card information.
+	Logging
+Program should be able to accurately log discrepancies found and report them to make the software maintenance process efficient.
 	Security
-	^^ Could be changed
+Program should be able to securely transfer sensitive data across servers. This includes data for important documents such as photo ID’s, passports, credit card and debit card numbers.
+
 
 Usability
 
