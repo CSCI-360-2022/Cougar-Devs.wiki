@@ -1,7 +1,7 @@
 CharlestonEvents Use Cases:
 
 USE CASE #1
-Purchasing a Ticket/n
+Purchasing a Ticket
 Scope: CharlestonEvents application
 Level: User goal
 Primary Actor: User
