@@ -1,20 +1,28 @@
 CharlestonEvents Use Cases:
 
-USE CASE #1
-**Purchasing a Ticket**
-**Scope:** CharlestonEvents application
-**Level:** User goal
-**Primary Actor:** User
-**Stakeholders and Interests:**
+# USE CASE #1
+## **Purchasing a Ticket**
+### **Scope:** 
+CharlestonEvents application
+### **Level:** 
+User goal
+### **Primary Actor:** 
+User
+### **Stakeholders and Interests:**
+**User:** 
+Wants to be able to purchase the ticket with minimal effort. Wants proof of purchase to confirm ticket purchase.
+**Government Tax Agencies:** 
+Wants to collect tax from every sale. May be multiple agencies, such as national, state, and county.
+**Company:** 
+Wants to be able to update the events available such as adding or deleting an event.
+**Payment Authorization Service:** 
+Wants to receive digital authorization requests in the correct format and protocol. Wants to accurately account for their payables to the store.
 
-**User:** Wants to be able to purchase the ticket with minimal effort. Wants proof of purchase to confirm ticket purchase.
-**Government Tax Agencies:** Wants to collect tax from every sale. May be multiple agencies, such as national, state, and county.
-**Company:** Wants to be able to update the events available such as adding or deleting an event.
-**Payment Authorization Service:** Wants to receive digital authorization requests in the correct format and protocol. Wants to accurately account for their payables to the store.
-
-**Preconditions:** User is logged in and must have a form of payment, User already selected an event from events.
-**Postconditions:** Users are able to purchase a ticket. Taxes are correctly calculated. Receipt is generated.
-**Main Success Scenario:**
+### **Preconditions:** 
+User is logged in and must have a form of payment, User already selected an event from events.
+### **Postconditions:** 
+Users are able to purchase a ticket. Taxes are correctly calculated. Receipt is generated.
+### **Main Success Scenario:**
 1. User logs in to the application
 2. User finds the event
 3. System presents total price with taxes calculated
@@ -22,7 +30,7 @@ USE CASE #1
 5. System updates the amount of tickets available
 6. System emails the receipt to the User
 7. System adds the event to User’s Calendar
-**Extensions:** 
+### **Extensions:** 
 *a. The user is not logged in:
 User finds the event .(used case moved to browsing section )
 System presents price without taxes being calculated
@@ -60,33 +68,38 @@ Technology and Data Variations list:
 The application must run on IOS Platform and Android Platform
 
 
-USE CASE #2
+#USE CASE #2
 
+## Browsing Shows
+
+### Name: 
 Browsing Shows
+### Scope: 
+Browse events
+### Level: 
+User goal
+### Primary Actor: 
+User
+### Stakeholders / Interest: 
 
-Name: Browsing Shows
-Scope: Browse events
-Level: User goal
-Primary Actor: USER
-Stakeholders / Interest: 
+**User:**
+The user wants to browse and see all events in Charleston, and be able to select an event and proceed on ticket purchasing window.  
 
-User: 
-	The user wants to browse and see all events in Charleston, and be able to select an event and proceed on ticket purchasing window.  
+**Event organizer:** 
+The event organizer could list all events for the following months and may do such a thing by requesting developers to update the app, events can be added or removed by the developer team only upon request form the event organizer .
 
-Event organizer: 
-	The event organizer could list all events for the following months and may do such a thing by requesting developers to update the app, events can be added or removed by the developer team only upon request form the event organizer .
+**Preconditions:** 
+User is logged in and must have a form of payment to be able to view the events.
 
-Preconditions: 
-	User is logged in and must have a form of payment to be able to view the events.
-
-Postconditions: User has browsed all events and selected the one particular event, and moved on to the purchasing window.
-Main Success Scenario:
+### **Postconditions:**
+User has browsed all events and selected the one particular event, and moved on to the purchasing window.
+### **Main Success Scenario:**
 User searches for an event . 
 User finds the event .
 User can chose the event
 User can see a brief description of the event such as date and title. 
 Selected events will be added to the purchasing basket(window).
-Extensions: 
+### **Extensions:** 
 *a. The user is not logged in:
 User searches for the event .
 User finds the event .
