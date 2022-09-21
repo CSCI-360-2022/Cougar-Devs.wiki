@@ -1,6 +1,6 @@
 ![download](https://user-images.githubusercontent.com/88456204/190509245-b495752b-55a1-462d-a931-5bef257fec2c.jpg)
 
-Welcome to the Cougar-Devs wiki!
+Welcome to the Cougar-Devs wiki! Our project is called CharlestonEVENTS!
 
 The team is Anil Chandler, Nima Bahrami, Gabriel Trezza
 
