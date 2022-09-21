@@ -3,6 +3,6 @@
 
 ## Terms - Definitions:
 
-items - Product of service for sale
+Items - Product of service for sale
 
-tickets - Electronic form of entry to specified show
+Tickets - Electronic form of entry to specified show
