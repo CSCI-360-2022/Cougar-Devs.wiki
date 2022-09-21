@@ -1,4 +1,4 @@
-CharlestonEvents Glossary:
+CharlestonEVENTS Glossary:
 
 
 Terms:			Definitions:
