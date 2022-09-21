@@ -1,3 +1,3 @@
-CharlestonEvents Vision:
+CharlestonEVENTS Vision:
 
-Our vision is to create a ticking platform to be used campus wide! This platform will be used largely with performances on campus, but hopefully for more as well. Users will be able to buy tickets at associated events with the College of Charleston. The project will be built using React Native and JavaScript. The mobile app will be able to run on all mobile devices (Androids, iPhones, etc.). The estimated time of delivery of the final product will be April 2022.
+Our vision is to create a ticking platform to be used campus wide! This platform will be used largely with performances on campus, but hopefully for more as well. Users will be able to buy tickets at associated events with the College of Charleston. The mobile app will be able to run on all mobile devices (Androids, iPhones, etc.). The estimated time of delivery of the final product will be December 2023.
