@@ -2,8 +2,8 @@
 
 # Welcome to the Cougar-Devs wiki! Our project is called CharlestonEVENTS!
 
-## The team is Anil Chandler, Nima Bahrami, Gabriel Trezza
+## Meet the Team!
+Anil Chandler, Nima Bahrami, Gabriel Trezza
 
 ## TEAM DELIVERABLES:
-
 [TD P1.pdf](https://github.com/CSCI-360-2022/Cougar-Devs/files/9576541/Secure.Ticketing.System.-.TD.P1.pdf)
