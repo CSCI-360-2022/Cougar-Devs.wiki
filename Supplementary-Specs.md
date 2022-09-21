@@ -9,11 +9,11 @@ Inception Draft	      Sept 15, 2022	First Draft			Anil Chandler
 This document is the repository of CharlestonEvents requirements which are not shown in use cases
 
 ## Functionality
-	### General Use
+### General Use
 Program should allow users to log in as well as browse shows, enter card information.
-	### Logging
+### Logging
 Program should be able to accurately log discrepancies found and report them to make the software maintenance process efficient.
-	### Security
+### Security
 Program should be able to securely transfer sensitive data across servers. This includes data for important documents such as photo ID’s, passports, credit card and debit card numbers.
 
 
