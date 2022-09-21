@@ -31,22 +31,22 @@ Users are able to purchase a ticket. Taxes are correctly calculated. Receipt is 
 6. System emails the receipt to the User
 7. System adds the event to User’s Calendar
 ### **Extensions:** 
-*a. The user is not logged in:
+A. The user is not logged in:
 User finds the event .(used case moved to browsing section )
 System presents price without taxes being calculated
 User tries to purchase the ticket
 System redirects the user to the login page
 
-*b. The event has no available tickets:
+B. The event has no available tickets:
 User searches for the event
 User finds the event
 System informs the user that there are no more tickets available
 
-*c. The user leaves the application before confirming purchase:
+C. The user leaves the application before confirming purchase:
 System saves the last page visited by the user
 When the user returns to the application, system displays the last page the user had visited
 
-*d. User method of payment has failed: 
+D. User method of payment has failed: 
 User inserts their method of payment
 The system submits the payment
 The form of payment has not been accepted
@@ -68,7 +68,7 @@ Technology and Data Variations list:
 The application must run on IOS Platform and Android Platform
 
 
-#USE CASE #2
+# USE CASE #2
 
 ## Browsing Shows
 
@@ -100,19 +100,21 @@ User can chose the event
 User can see a brief description of the event such as date and title. 
 Selected events will be added to the purchasing basket(window).
 ### **Extensions:** 
-*a. The user is not logged in:
+A. The user is not logged in:
 User searches for the event .
 User finds the event .
 User may not be able to move on to the purchasing pos.
-*b. User selected expired/past events:
+
+B. User selected expired/past events:
 The user will be notified by an alert that the event does not exist or expire.
 User can dismiss the alert and browse other events.
 
-  *c. The user is logged in:
+C. The user is logged in:
 User may chose to browse events.
 The events must not be expired. 
 User may select an event and come back from purchasing terminal, without actually purchasing any ticket.
- *d. No event exists:
+
+D. No event exists:
 In case no event exist, event page/window notifies the user that currently there is no available events in Charleston.
 Special Requirements: 
 	-	The UI must be user friendly.
