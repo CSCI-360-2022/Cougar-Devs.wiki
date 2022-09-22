@@ -14,7 +14,7 @@ Wants to be able to purchase the ticket with minimal effort. Wants proof of purc
 **Government Tax Agencies:** 
 Wants to collect tax from every sale. May be multiple agencies, such as national, state, and county.<br/>
 **Company:** 
-Wants to be able to update the events available such as adding or deleting an event.
+Wants to be able to update the events available such as adding or deleting an event. <br/>
 **Payment Authorization Service:** 
 Wants to receive digital authorization requests in the correct format and protocol. Wants to accurately account for their payables to the store.
 
