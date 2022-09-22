@@ -74,7 +74,7 @@ Operation: login()
 
 Cross reference: Use case not defined
 
-Preconditions: None
+Preconditions: The app has been opened
 
 Postconditions: 
 
@@ -96,18 +96,6 @@ Postconditions:
 - p.TotalAmount became Total Amount 
 
 
-Operation: receipt()
-
-Cross-reference: Use case has not been defined
-
-Preconditions: User purchased a ticket
-
-Postconditions:
-
- - A receipt instance “rcp” has been created
- - Rcp has been associated with the User
-
-
 Operation: retrieves()
 
 Cross-reference: User case has not been created
@@ -126,8 +114,23 @@ Operation: updates()
 Cross-reference: User case has not been defined
 
 Preconditions: User must be logged in and Events needs to have modifications
+
 Postconditions:
+
  - An update instance “upd” has been created
+
  - upd.TotalAmtTicketsLeft became Tickets amount
+
+Operation: receipt()
+
+Cross-reference: Use case has not been defined
+
+Preconditions: User purchased a ticket
+
+Postconditions:
+
+ - A receipt instance “rcp” has been created
+
+ - Rcp has been associated with the User
 
 
