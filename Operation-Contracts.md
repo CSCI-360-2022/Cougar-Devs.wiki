@@ -9,6 +9,7 @@ Preconditions: None
 
 Postconditions: First View Presents
 
+
 Operation: login()
 
 Cross References: Use Case: Not Defined
@@ -20,6 +21,7 @@ Postconditions:
 - A SalesLineItem instance was created (instance creation).
 
 - The App associated with the current user (association formed)
+
 
 Operation: searching()
   
@@ -56,6 +58,7 @@ Postconditions:
 
  - The current Sale was associated with the event organizer (association formed)
 
+
 ## Operation Contract #2 - Browsing Tickets
 
 Operation: open()
@@ -65,6 +68,7 @@ Cross reference: none
 Preconditions: none
 
 Postconditions: none
+
 
 Operation: login()
 
@@ -78,6 +82,7 @@ Postconditions:
 
 - LGI has been associated with the User.
 
+
 Operation: purchases()
 
 Cross reference: Use case: Purchasing a ticket
@@ -90,6 +95,7 @@ Postconditions:
 
 - p.TotalAmount became Total Amount 
 
+
 Operation: receipt()
 
 Cross-reference: Use case has not been defined
@@ -100,6 +106,7 @@ Postconditions:
 
  - A receipt instance “rcp” has been created
  - Rcp has been associated with the User
+
 
 Operation: retrieves()
 
@@ -112,6 +119,7 @@ Postconditions:
  - An instance events has been created
 
  - Events has been displayed in the app
+
 
 Operation: updates()
 
