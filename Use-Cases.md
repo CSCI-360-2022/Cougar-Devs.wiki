@@ -12,7 +12,7 @@ User
 **User:** 
 Wants to be able to purchase the ticket with minimal effort. Wants proof of purchase to confirm ticket purchase.
 **Government Tax Agencies:** 
-Wants to collect tax from every sale. May be multiple agencies, such as national, state, and county.
+Wants to collect tax from every sale. May be multiple agencies, such as national, state, and county.<br/>
 **Company:** 
 Wants to be able to update the events available such as adding or deleting an event.
 **Payment Authorization Service:** 
