@@ -7,10 +7,10 @@ Our project is called CharlestonEVENTS!
 Our team is made up of: Anil Chandler, Nima Bahrami, and Gabriel Trezza
 
 ## TEAM DELIVERABLES:
-[TD P1.pdf](https://github.com/CSCI-360-2022/Cougar-Devs/files/9576541/Secure.Ticketing.System.-.TD.P1.pdf)
+[TD P1.pdf](https://github.com/CSCI-360-2022/Cougar-Devs/files/9576541/Secure.Ticketing.System.-.TD.P1.pdf) - 9/15/22
 
-[TD P2.pdf](https://github.com/CSCI-360-2022/Cougar-Devs/files/9628816/Secure.Ticketing.System.-.TD.P2.pdf)
+[TD P2.pdf](https://github.com/CSCI-360-2022/Cougar-Devs/files/9628816/Secure.Ticketing.System.-.TD.P2.pdf) - 9/22/22
 
-[TD P3.pdf](https://github.com/CSCI-360-2022/Cougar-Devs/files/9675871/TD.P3.pdf)
+[TD P3.pdf](https://github.com/CSCI-360-2022/Cougar-Devs/files/9675871/TD.P3.pdf) - 9/29/22
 
-[TD P4.pdf](https://github.com/CSCI-360-2022/Cougar-Devs/files/9678583/TD.P4.pdf)
+[TD P4.pdf](https://github.com/CSCI-360-2022/Cougar-Devs/files/9678583/TD.P4.pdf) - 9/29/22
