@@ -10,3 +10,5 @@ Our team is made up of: Anil Chandler, Nima Bahrami, and Gabriel Trezza
 [TD P1.pdf](https://github.com/CSCI-360-2022/Cougar-Devs/files/9576541/Secure.Ticketing.System.-.TD.P1.pdf)
 
 [TD P2.pdf](https://github.com/CSCI-360-2022/Cougar-Devs/files/9628816/Secure.Ticketing.System.-.TD.P2.pdf)
+
+[TD P3.pdf](https://github.com/CSCI-360-2022/Cougar-Devs/files/9675871/TD.P3.pdf)
