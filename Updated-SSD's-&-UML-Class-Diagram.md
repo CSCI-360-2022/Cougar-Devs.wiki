@@ -1,10 +1,10 @@
 
-UML Diagram
+## UML Diagram
 
 <img width="535" alt="Screen Shot 2022-10-20 at 4 41 51 PM" src="https://user-images.githubusercontent.com/112132451/197053864-4897ed64-c1f7-4a1b-b0d0-8c56444d5ba9.png">
 
 
-SSD's
+## SSD's
 
 <img width="459" alt="Screen Shot 2022-10-20 at 4 42 04 PM" src="https://user-images.githubusercontent.com/112132451/197053868-06969bf5-2976-4183-9fef-f8e3e47fdea5.png">
 
