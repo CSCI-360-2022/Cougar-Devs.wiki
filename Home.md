@@ -17,4 +17,7 @@ Our team is made up of: Anil Chandler, Nima Bahrami, and Gabriel Trezza
 
 [TD P5.pdf](https://github.com/CSCI-360-2022/Cougar-Devs/files/9832495/TD.P5.pdf) - 10/20/22
 
+[TD P6.pdf](https://github.com/CSCI-360-2022/Cougar-Devs/files/9881646/TD.P6.pdf) - 10/27/22
+
+
 
