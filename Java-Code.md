@@ -1,3 +1,0 @@
-# CharlestonEvents - Java Code
-
-## 
