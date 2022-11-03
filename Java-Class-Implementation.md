@@ -67,8 +67,28 @@ public class Users<string> {
 
 ## Events
 
-
-### MISSING
+```
+public class Events {
+   private int numTickets;
+   private int price;
+  
+  public void setNumTickets(int ticketsNumber){ //set number of tickets available
+       this.numTickets = ticketsNumber;
+   }
+ 
+   public void setPrice(int amount){ //set price of tickets available
+       this.price = amount;
+   }
+ 
+   public int getPrice(){ //get the price of the ticket
+       return this.price;
+   }
+ 
+   public int getNumTickets(){ //get the number of tickets available
+       return this.numTickets;
+   }
+}
+```
 
 
 ## Basket
