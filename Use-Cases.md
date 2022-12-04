@@ -28,8 +28,6 @@ Users are able to purchase a ticket. Taxes are correctly calculated. Receipt is 
 3. System presents total price with taxes calculated
 4. User pays and System handles payment
 5. System updates the amount of tickets available
-6. System emails the receipt to the User
-7. System adds the event to User’s Calendar
 ### **Extensions:** 
 A. The user is not logged in:
 User finds the event .(used case moved to browsing section )
