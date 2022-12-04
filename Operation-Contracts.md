@@ -129,8 +129,6 @@ Preconditions: User purchased a ticket
 
 Postconditions:
 
- - A receipt instance “rcp” has been created
-
- - Rcp has been associated with the User
+ - An alert is presented to with details of receipt
 
 
