@@ -2,8 +2,9 @@
 
 ## Sequence System Diagram #1 - Purchasing Tickets
 
-![IMG_7111 Medium](https://user-images.githubusercontent.com/112132451/191839009-2153900e-09f5-4886-b005-79d9f3517fb9.png)
+<img width="351" alt="image" src="https://user-images.githubusercontent.com/112132451/205521599-8d487c93-2ac1-4016-a3ab-9d2af1b63ca6.png">
+
 
 ## Sequence System Diagram #2 - Browsing Shows
 
-![IMG_4506 Medium](https://user-images.githubusercontent.com/112132451/191839003-3bbbd130-52c5-480f-8bfe-9557152d8440.png)
+<img width="351" alt="image" src="https://user-images.githubusercontent.com/112132451/205521611-7aea7cbe-ca32-4a2c-a1c7-428d11f1bcfb.png">
